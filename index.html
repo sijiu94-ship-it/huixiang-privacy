@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私政策 · 回响（回复记录）</title>
+<style>
+  :root { --green:#0d7a5f; --ink:#1a1f26; --muted:#5c6672; --line:#e5e9ed; --bg:#f7f9fa; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:16px/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; }
+  .wrap { max-width:760px; margin:0 auto; padding:0 24px 80px; }
+  header { background:#fff; border-bottom:1px solid var(--line); padding:36px 24px; margin-bottom:32px; }
+  header .inner { max-width:760px; margin:0 auto; }
+  .brand { display:flex; align-items:center; gap:12px; font-weight:700; font-size:20px; }
+  .brand i { width:32px; height:32px; border-radius:9px; background:var(--green); color:#fff;
+             display:flex; align-items:center; justify-content:center; font-style:normal; font-size:18px; }
+  h1 { font-size:30px; margin:28px 0 8px; }
+  .meta { color:var(--muted); font-size:14px; margin-bottom:40px; }
+  h2 { font-size:19px; margin:36px 0 10px; padding-left:12px; border-left:4px solid var(--green); }
+  p { margin:10px 0; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:20px 24px; margin:16px 0; }
+  .card p:first-child { margin-top:0; }
+  .card p:last-child { margin-bottom:0; }
+  table { width:100%; border-collapse:collapse; margin:14px 0; background:#fff; }
+  th, td { border:1px solid var(--line); padding:11px 14px; text-align:left; vertical-align:top; font-size:15px; }
+  th { background:#f0f5f3; width:34%; font-weight:600; }
+  ul { margin:10px 0; padding-left:22px; }
+  li { margin:6px 0; }
+  strong { color:var(--green); }
+  .callout { background:#eaf6f1; border:1px solid #bfe3d5; border-radius:12px; padding:18px 22px; margin:20px 0; }
+  footer { margin-top:50px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
+  a { color:var(--green); }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <div class="brand"><i>回</i> 回响 · 回复记录</div>
+  <h1>隐私政策</h1>
+  <div class="meta">生效日期：2026 年 12 月 3 日 · 版本 1.14.4</div>
+</div></header>
+
+<div class="wrap">
+
+<div class="callout">
+  <strong>一句话总结：</strong>这个扩展不收集、不上传、不共享你的任何数据。所有记录只保存在你自己的浏览器里，我们没有任何服务器，也看不到你的数据。
+</div>
+
+<h2>1. 我们收集什么</h2>
+<div class="card">
+  <p><strong>不收集任何个人信息。</strong>本扩展没有账号体系、没有服务器、没有分析或广告 SDK，也不会向任何第三方发送数据。</p>
+  <p>为了实现功能，扩展会在<strong>你的浏览器本机</strong>保存以下内容（均通过 <code>chrome.storage.local</code>）：</p>
+  <ul>
+    <li>你回复过的用户名、回复发生的日期与时间段；</li>
+    <li>你手动记录的「谁回复了我」名单，以及你自己发的推文编号和摘要；</li>
+    <li>你设置的每日必评名单、备注、标签、开关和外观偏好。</li>
+  </ul>
+  <p>这些字段只用于在你自己的浏览器里展示统计结果。它们<strong>不会离开你的设备</strong>。</p>
+</div>
+
+<h2>2. 我们如何使用信息</h2>
+<div class="card">
+  <p>仅用于本扩展的核心功能：在你浏览 X（推特）时，在你自己的页面上显示互动标记、生成回声账本和复盘统计。</p>
+  <p>我们<strong>不会</strong>用这些数据做画像、广告、推荐，也<strong>不会</strong>出售、出租或与任何第三方共享。</p>
+</div>
+
+<h2>3. 网络访问声明</h2>
+<div class="card">
+  <p>扩展<strong>不发起任何网络请求</strong>。它只在 <code>x.com</code> 和 <code>twitter.com</code> 页面上读取当前已经加载好的 DOM 内容（例如用户名），不调用 X 的后台接口，不读取 Cookie、密码、私信或任何受保护内容。</p>
+  <p>扩展在浏览器本地完成所有计算，不存在「上传到服务器」这一步。</p>
+</div>
+
+<h2>4. 权限说明</h2>
+<table>
+  <tr><th>权限</th><th>为什么需要</th></tr>
+  <tr><td>storage / unlimitedStorage</td><td>把你的互动记录保存在本机浏览器里，这是扩展存在的基础。</td></tr>
+  <tr><td>alarms</td><td>按天清理超过 30 天的旧记录，避免本机数据无限增长。</td></tr>
+  <tr><td>sidePanel</td><td>允许你在浏览器侧栏打开数据中心，作为弹窗之外的另一种查看方式。</td></tr>
+  <tr><td>x.com / twitter.com 主机权限</td><td>扩展只在这两个站点运行，用于读取页面上已加载的用户名和恢复你发出的回复。不向它们发送请求。</td></tr>
+</table>
+
+<h2>5. 你的控制权</h2>
+<div class="card">
+  <ul>
+    <li><strong>随时导出：</strong>在「数据中心」可以把所有数据导出为 JSON 或 CSV 文件，保存到你自己手里。</li>
+    <li><strong>随时删除：</strong>在「数据中心」点「清空互动数据」，本机记录会被立即删除，不可恢复。</li>
+    <li><strong>随时卸载：</strong>在 Chrome 扩展管理页移除扩展，浏览器会同时清除它保存的数据。</li>
+    <li><strong>随时停用：</strong>弹窗顶部有总开关，关闭后扩展不再记录，但已有数据保留。</li>
+  </ul>
+</div>
+
+<h2>6. 儿童隐私</h2>
+<div class="card">
+  <p>本扩展面向普通 X 用户，不面向 13 岁以下的儿童，也不会有意收集儿童信息。如果你发现儿童数据被保存，请通过下方联系方式告知，我们会立即处理（由于数据只在本机，实际删除由你在扩展内完成）。</p>
+</div>
+
+<h2>7. 第三方</h2>
+<div class="card">
+  <p>本扩展不使用任何第三方统计、广告或云服务。它不嵌入外部脚本、字体或图片，也不加载远程资源。</p>
+  <p>扩展运行在 X 网站上，X 自身的隐私政策由其运营方负责，与本扩展无关。</p>
+</div>
+
+<h2>8. 政策更新</h2>
+<div class="card">
+  <p>如果本政策有实质变更，我们会在扩展更新说明中标注，并在本页面更新生效日期。由于我们不收集你的联系方式，无法主动通知，请在使用前留意当前版本。</p>
+</div>
+
+<h2>9. 联系我们</h2>
+<div class="card">
+  <p>对本隐私政策有任何疑问、意见或数据相关请求，请发送邮件至：</p>
+  <p><strong>联系方式：<a href="mailto:sijiu94@gmail.com">sijiu94@gmail.com</a></strong></p>
+  <p>我们会在收到后尽快回复。</p>
+</div>
+
+<footer>
+  回响 · 回复记录 — 独立开发者制作的第三方工具，与 X Corp. 无任何隶属或背书关系。<br>
+  本页面为静态说明页，访问本页不会收集任何信息。
+</footer>
+
+</div>
+</body>
+</html>
